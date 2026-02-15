@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeCompare</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>CodeCompare</h1>
+    <p>One problem. All languages. Crystal clear.</p>
+  </header>
+
+  <section class="search-section">
+    <input type="text" id="searchInput" placeholder="Search programs (e.g., palindrome)" />
+    
+    <select id="difficultyFilter">
+      <option value="">All Levels</option>
+      <option value="Basic">Basic</option>
+      <option value="Intermediate">Intermediate</option>
+      <option value="Advanced">Advanced</option>
+    </select>
+
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+    </select>
+  </section>
+
+  <section class="programs-grid" id="programsContainer">
+    <!-- Cards will be inserted here dynamically -->
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

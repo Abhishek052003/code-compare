@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "slug": "palindrome",
+    "title": "Palindrome Program",
+    "category": "Strings",
+    "difficulty": "Basic",
+    "short_description": "Check whether a string is a palindrome or not.",
+
+    "concept": {
+      "what": "A palindrome is a word or number that reads the same forward and backward.",
+      "why": "It is commonly used to understand string manipulation and loops.",
+      "real_world_example": "Racecar, 121, level"
+    },
+
+    "algorithm": [
+      "Take input from user.",
+      "Reverse the string.",
+      "Compare original and reversed string.",
+      "If both are same → Palindrome.",
+      "Else → Not a palindrome."
+    ],
+
+    "example": {
+      "input": "madam",
+      "output": "Palindrome"
+    },
+
+    "languages": [
+      {
+        "name": "Python",
+        "code": "text = input(\"Enter string: \")\nif text == text[::-1]:\n    print(\"Palindrome\")\nelse:\n    print(\"Not Palindrome\")",
+
+        "line_explanation": [
+          "Take input from user.",
+          "Reverse string using slicing.",
+          "Compare original and reversed string.",
+          "Print result."
+        ],
+
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+
+        "common_errors": [
+          {
+            "error": "IndentationError",
+            "reason": "Improper spacing before print statement.",
+            "solution": "Use proper indentation (4 spaces)."
+          }
+        ]
+      },
+
+      {
+        "name": "Java",
+        "code": "import java.util.Scanner;\npublic class Palindrome {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        String text = sc.nextLine();\n        String reversed = new StringBuilder(text).reverse().toString();\n        if(text.equals(reversed))\n            System.out.println(\"Palindrome\");\n        else\n            System.out.println(\"Not Palindrome\");\n    }\n}",
+
+        "line_explanation": [
+          "Import Scanner class.",
+          "Create main method.",
+          "Take input.",
+          "Reverse string using StringBuilder.",
+          "Compare using equals().",
+          "Print result."
+        ],
+
+        "time_complexity": "O(n)",
+        "space_complexity": "O(n)",
+
+        "common_errors": [
+          {
+            "error": "Class name mismatch",
+            "reason": "File name must match class name.",
+            "solution": "Save file as Palindrome.java."
+          }
+        ]
+      }
+    ]
+  }
+]
