@@ -6,6 +6,8 @@ async function loadProgram() {
 
   const params = new URLSearchParams(window.location.search);
   const slug = params.get("slug");
+  console.log("Programs loaded:", programs);
+  console.log("Slug:", slug);
 
   const program = programs.find(p => p.slug === slug);
 
