@@ -142,3 +142,5 @@ function renderCompare(program) {
     `;
   });
 }
+
+loadProgram();
