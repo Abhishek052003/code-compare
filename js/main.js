@@ -6,7 +6,7 @@ const difficultyFilter = document.getElementById("difficultyFilter");
 const categoryFilter = document.getElementById("categoryFilter");
 
 async function loadPrograms() {
-  const response = await fetch("data/programs.json");
+  const response = await fetch("./data/programs.json");
   programs = await response.json();
 
   populateCategories();
